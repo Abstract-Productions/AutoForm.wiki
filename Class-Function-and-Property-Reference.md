@@ -66,7 +66,7 @@ Prints the contents of the _$foot_ property. If the value is an anonymous functi
 
 **wrap($content)**
 
-Calls the _$head()_ function, prints _$content_, and then calls the _$foot()_ function.
+Calls the _head()_ function, prints _$content_, and then calls the _foot()_ function.
 
 **set_head($header)**
 
@@ -86,11 +86,17 @@ Sets the _$footer_ variable. Can use a string or an anonymous function.
 
 **new_page()**
 
+Starts a new page while setting up form fields. Does not need to be called for the first page.
+
 **add_validation($field_name, $validate)**
+
+
 
 **att($Attribs = [])**
 
 **tag($tag_name, $Attribs = [], $close_after = NULL, $xtra = "")**
+
+
 
 **inp_set($var, $val)**
 
