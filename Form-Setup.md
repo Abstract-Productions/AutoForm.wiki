@@ -1,5 +1,3 @@
-# Form Setup
-
 To use AutoForm, include the PHP file and instantiate an object of class AutoForm:
 
 ```
@@ -54,5 +52,3 @@ By default, an anti-robot measure is included that will generate a validation er
 # Setting Fields
 
 # Pages
-
-# Validation
