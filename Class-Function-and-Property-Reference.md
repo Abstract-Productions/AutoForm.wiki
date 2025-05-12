@@ -2,15 +2,27 @@
 
 **$header**
 
+This variable stores the string or function for the content above the form. Can be set upon instantiation or with the _set_head()_ function.
+
 **$footer**
+
+This variable stores the string or function for the content below the form. Can be set upon instantiation or with the _set_foot()_ function.
 
 **$Input**
 
+This is an associative array with the user's input, which will be either the POST or the GET variable, or a combination of the two depending on what was set for the _$method_ property.
+
 **$Sanitized**
+
+Upon initialization, the $Input array is copied to _$Sanitized_ and its values are sanitized for safe output to HTML.
 
 **$form_name**
 
+The _name_ attribute of the form is stored here. Can be set upon instantiation.
+
 **$method**
+
+
 
 **$enctype**
 
@@ -46,15 +58,27 @@
 
 **head()**
 
+Prints the contents of the _$head_ property. If the value is an anonymous function, the function is called with the current instance of the AutoForm class as an optional argument.
+
 **foot()**
+
+Prints the contents of the _$foot_ property. If the value is an anonymous function, the function is called with the current instance of the AutoForm class as an optional argument.
 
 **wrap($content)**
 
+Calls the _$head()_ function, prints _$content_, and then calls the _$foot()_ function.
+
 **set_head($header)**
+
+Sets the _$header_ variable. Can use a string or an anonymous function.
 
 **set_foot($footer)**
 
+Sets the _$footer_ variable. Can use a string or an anonymous function.
+
 **display_form()**
+
+
 
 **add_fields($Arr = [])**
 
