@@ -2,28 +2,30 @@
 
 To use AutoForm, include the PHP file and instantiate an object of class AutoForm:
 
-`<?php
+```
+<?php
   require "AutoForm.php";
+  $AF = new AutoForm();
+```
 
-  $AF = new AutoForm();`
-
-The constructor of the AutoForm class takes one optional parameter, which is an associative array which can have the following variables:
+The constructor of the AutoForm class takes one optional parameter, which is an associative array which can have the following elements:
 
 **method** (default value: "BOTH")
-  AutoForm will use this variable to determine whether to send and interpret data via GET or POST. This will determine the _method_ attribute of the HTML _form_ tag.
+
+AutoForm will use this variable to determine whether to send and interpret data via GET or POST. This will determine the _method_ attribute of the HTML _form_ tag.
 
   "GET": sends and receives data from the URL string only
   "POST": sends and receives data via HTTP POST method
   "BOTH": sends and receives data via HTTP POST, looks at both GET and POST variables, with POST taking precedence
 
 **form_name** (default value: "form1")
-  Determines the _name_ attribute of the form, which is used by the JavaScript side to access the form fields.
+Determines the _name_ attribute of the form, which is used by the JavaScript side to access the form fields.
 
 **enctype** (default value: "")
-  Determines the _enctype_ attribute of the form. 
+Determines the _enctype_ attribute of the form. 
 
 **ajax** (default value: true)
-  Determines whether or not to perform AJAX validation. If set to true, then fields are validated by AJAX when the user hits the submit button, without reloading the page first. If there are errors in the AJAX validation, error messages are shown. If the form passes AJAX validation, the form will be submitted. NOTE: validation will be performed again upon form submission.
+Determines whether or not to perform AJAX validation. If set to true, then fields are validated by AJAX when the user hits the submit button, without reloading the page first. If there are errors in the AJAX validation, error messages are shown. If the form passes AJAX validation, the form will be submitted. NOTE: validation will be performed again upon form submission.
 
   If _ajax_ is set to false, then the form is simply submitted when the user hits the submit button.
 
